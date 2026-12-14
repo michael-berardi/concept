@@ -1,5 +1,12 @@
 # Concept
 
+[![Latest release](https://img.shields.io/github/v/release/michael-berardi/concept?style=flat-square&label=release)](https://github.com/michael-berardi/concept/releases/latest)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
+[![Platform](https://img.shields.io/badge/platform-macOS%20%C2%B7%20Self--hosted_web-555?style=flat-square)](#install)
+[![Git sync](https://img.shields.io/badge/storage-plain_Markdown_%2B_Git-3178C6?style=flat-square)](#work-with-your-files)
+
+**A team workspace that is just a folder of plain Markdown files — native Mac app or self-hosted web.**
+
 Pages, databases and boards for teams that want their content in plain Markdown.
 Use a local folder in the native Mac app, or self-host the web app for shared
 workspaces, roles and folder permissions. Both support Git sync.
@@ -62,6 +69,8 @@ Pages live in `Pages/`, database rows in `Data/<database>/`, attachments in
 frontmatter. Accounts, permissions and comments live in the server's SQLite
 database, not in the vault. See the [format](docs/SPEC.md) and [REST API](docs/API.md).
 
+If Concept replaced a heavier wiki or kept your team's docs in plain Git, starring the repo helps others find it. Rough edges → [open an issue](https://github.com/michael-berardi/concept/issues).
+
 ## Develop
 
 Use Node 22.13+ and pnpm 10.27.0. Build before testing: the server's static-serving
@@ -90,8 +99,10 @@ server's data directory. Details: [PRIVACY.md](PRIVACY.md).
 
 ## License
 
-MIT
+[MIT](LICENSE).
 
 ---
 
-Part of [Pareto Cybernetics](https://paretocybernetics.com/projects/concept/): free, private, open-source tools for working with AI agents.
+**Works well with** [Retex](https://github.com/michael-berardi/retex) (Markdown vault CLI & MCP) · [Skribi](https://github.com/michael-berardi/skribi) (continuous Markdown reader) · [OpenMail](https://github.com/michael-berardi/openmail) (local SQLite mail) · [All projects →](https://github.com/michael-berardi)
+
+Part of [Pareto Cybernetics](https://paretocybernetics.com/projects/concept/): free, private, open-source software.
