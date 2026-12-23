@@ -53,7 +53,9 @@ when current, 10 when an update is available, and 1 with the cause when the
 check failed.
 
 `CONCEPT_NO_UPDATE_CHECK=1` turns the check off and deletes `update-check.json`
-and the browser's notice state. The check is also off when `CI` is set.
+and the browser's notice state. The check is also off when `CI` is set. With
+Docker Compose, add `CONCEPT_NO_UPDATE_CHECK: "1"` under `environment` in
+`docker-compose.yml` and run `docker compose up -d` again.
 
 ## Privacy
 
