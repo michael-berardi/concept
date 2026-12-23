@@ -8,7 +8,7 @@ Concept is a shared workspace for pages, tables and boards. Your pages and table
   <img src="docs/screenshots/page.png" alt="A page in Concept with its outline, links and a small graph" width="900">
 </p>
 
-Use the Mac app with a folder on your computer, or run the web app on your own server for a team.
+Most workspace apps keep your pages in their own database. In Concept, you can open your pages with any text editor, search them, back them up and take them with you. Use the Mac app with a folder on your computer, or run the web app on your own server for a team.
 
 ## Install
 
