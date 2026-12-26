@@ -1,20 +1,32 @@
 # Concept
 
-Concept is a shared workspace for pages, tables and boards. Your pages and table rows are ordinary Markdown files that you own.
+A team workspace you can open in a text editor. Pages, tables and boards live in plain Markdown. No export required.
 
-[Website](https://paretocybernetics.com/projects/concept/) · [Download for Mac](https://github.com/michael-berardi/concept/releases/latest/download/Concept-macos-universal.zip) · [Host it yourself](docs/SELF-HOSTING.md) · [Changelog](CHANGELOG.md)
+**Back it up, search it or walk away with it: your content is already files, on your Mac or on your own server.**
+
+[Website](https://paretocybernetics.com/projects/concept/) · [Guide](docs/guide.md) · [Host it yourself](docs/SELF-HOSTING.md) · [Releases](https://github.com/michael-berardi/concept/releases) · [Changelog](CHANGELOG.md)
 
 <p align="center">
   <img src="docs/screenshots/page.png" alt="A page in Concept with its outline, links and a small graph" width="900">
 </p>
 
-Most workspace apps keep your pages in their own database. In Concept, you can open your pages with any text editor, search them, back them up and take them with you. Use the Mac app with a folder on your computer, or run the web app on your own server for a team.
+## Why Concept
+
+- **Files, not a locked database.** Pages and rows are Markdown with front matter, ready for your editor, scripts and [Retex](https://github.com/michael-berardi/retex) search.
+- **Change a file anywhere and Concept picks it up.**
+- **One person or a team.** A Mac app for your own folder, or a self-hosted web app with invitations, comments and folder permissions.
+- **History on your terms.** Turn on Git sync to a repository you choose.
+
+<p align="center">
+  <img src="docs/screenshots/board.png" alt="A board of deals" width="440">
+  <img src="docs/screenshots/mac.png" alt="The Mac app" width="440">
+</p>
 
 ## Install
 
-**On a Mac:** you need macOS 14 or newer. [Download Concept](https://github.com/michael-berardi/concept/releases/latest/download/Concept-macos-universal.zip), unzip it and open the app.
+**On a Mac** (macOS 14 or newer): [download Concept](https://github.com/michael-berardi/concept/releases/latest/download/Concept-macos-universal.zip), unzip it and open the app.
 
-**For a team:** on a computer with Git and Docker, run:
+**For a team,** on a computer with Git and Docker:
 
 ```sh
 git clone https://github.com/michael-berardi/concept.git
@@ -22,29 +34,27 @@ cd concept
 docker compose up -d
 ```
 
-Create the first account before anyone else can reach the server, because it becomes the administrator. Read [Self-hosting](docs/SELF-HOSTING.md) before you put it online, and back up the whole data volume, not just the pages.
+Create the first account before anyone else can reach the server, because it becomes the administrator. Read [Self-hosting](docs/SELF-HOSTING.md) before you put it online.
 
 ## First use
 
-In the Mac app, choose **New Vault** and **CRM starter** to make a customer tracker, or **Open Vault** for a workspace you already have. Edit a page or drag a card to another column, and the change is saved in your folder. To add your own Markdown files, put them in its Pages folder.
+In the Mac app, choose **New Vault** and **CRM starter** for a ready-made customer tracker, or **Open Vault** for a workspace you already have. Edit a page or drag a card to another column, and the change is saved in your folder.
 
 In the web app, open <http://localhost:8787> and create the first account.
 
-## What it does
+## What you can do
 
-- **Pages** that link to each other, with properties and a list of what links back.
-- **Tables and boards** for customers, projects or anything else. Drag a card to move it.
-- **Teams**, in the web app, with invitations, comments and permissions for each folder.
-- **Git sync**, so you have a history and can work in several places.
-- **Your own tools.** Edit the files in another program, and Concept picks up the change. [Retex](https://github.com/michael-berardi/retex) can search them too.
-- **Six themes**, light and dark.
+- **Write linked pages** with properties, backlinks and, in the web app, a graph view.
+- **Run tables and boards** for customers, projects or anything else, and drag cards to move them.
+- **Work as a team** with invitations, comments and permissions for each folder.
+- **Bring your Markdown** by putting files in the vault's Pages folder.
+- **Pick a look** from six light and dark themes.
+- **Update safely:** Mac updates are signed, and installing them automatically is your choice.
 
-<p align="center">
-  <img src="docs/screenshots/board.png" alt="A board of deals" width="440">
-  <img src="docs/screenshots/mac.png" alt="The Mac app" width="440">
-</p>
+## Compatibility and limitations
 
-Accounts, permissions and comments are kept in a database on the server, not in your files.
+- The desktop app is for macOS. Everyone else uses the self-hosted web app.
+- Accounts, permissions and comments live in the server database, not in your files, so back up the whole data volume.
 
 ## Privacy
 
